@@ -6,11 +6,11 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.0.1` · 2.25 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[TidyPulse v1.0.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.1-macOS.dmg)
-- **GitHub Releases 下载**：[TidyPulse v1.0.1 (.dmg)](https://github.com/echan666/TidyPulse/releases/download/v1.0.1/TidyPulse-v1.0.1-macOS.dmg)
+- **当前版本**：`v1.0.2` · 2.30 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[TidyPulse v1.0.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.2-macOS.dmg)
+- **GitHub Releases 下载**：[TidyPulse v1.0.2 (.dmg)](https://github.com/echan666/TidyPulse/releases/download/v1.0.2/TidyPulse-v1.0.2-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/TidyPulse/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/731c3c8f2689)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/d8026c40800f)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/TidyPulse/issues/1)
 
 ## 🎬 实机演示
@@ -18,14 +18,6 @@
 https://github.com/user-attachments/assets/ce23fc71-5fa0-4e44-8797-e138cfd99bd9
 
 ## ✨ 核心特性
-
-### 给Mac桌面做了个v1.0.1自动归档小工具
-
-TidyPulse v1.0.1（仅 2.25 MB，纯原生 Swift）：
-
-• 1 天截图 / 7 天文档按天数规则自动归档（支持子文件夹）
-• 无用安装包列清单勾选清理，绝不静默删文件
-• 拖入白名单永久保护，全操作支持一键撤销
 
 - **无用文件「暂留待清理」机制**：`.dmg / .pkg / .iso / .tmp` 与 `0 KB` 空文件默认**绝不自动删除**，而是归入「待清理」收件箱暂留原位，由用户过目勾选后再移入系统废纸篓。
 - **代码工程与拖拽白名单自动豁免**：递归扫描桌面/下载普通子文件夹时，自动识别并整夹跳过包含 `.git`、`Package.swift`、`package.json`、`.xcodeproj` 的开发工程目录；支持将任意文件/目录拖入白名单，或点选 `重要 / 合同 / 发票 / 置顶` 排除词永久跳过。
@@ -43,12 +35,12 @@ TidyPulse v1.0.1（仅 2.25 MB，纯原生 Swift）：
 
 ![TidyPulse 深色无框线界面](https://github.com/user-attachments/assets/d89f90bf-5190-4669-8546-cf7f7342162d)
 
-## 📦 版本更新说明（v1.0.1）
+## 📦 版本更新说明（v1.0.2）
 
-- **版本号**：`v1.0.1`
-- **更新说明**：Apple 27 液态玻璃极简悬浮侧边栏界面重构；新增桌面及子文件夹递归扫描；全新下拉式天数规则选择栏与无框线石墨黑深色模式；内置多线路 CDN 免梯静默自动更新。
-- **安装包**：`TidyPulse-v1.0.1-macOS.dmg`（2.25 MB）
-- **SHA-256**：`568747416b8df3945d4f28fc330837124c016dd21f0212e57f65ecc609cb2c18`
+- **版本号**：`v1.0.2`
+- **更新说明**：扫描提速 63.8%，全链路异步非阻塞扫描与归档；新增 .xcodeproj/.photoslibrary 工程包与符号链接防护及跨卷原子移动；修复待办目标目录展示、白名单多词换行与历史记录访达定位
+- **安装包**：`TidyPulse-v1.0.2-macOS.dmg`（2.30 MB）
+- **SHA-256**：`6d24a4caf16673f577573528feead5491b4fe76a050555ed0bcc05295c62c792`
 
 ## 💬 使用反馈与更新动态
 
