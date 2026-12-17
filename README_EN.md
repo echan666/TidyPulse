@@ -2,13 +2,13 @@
 
 🌐 [简体中文](https://github.com/echan666/TidyPulse#readme) | **English**
 
-> 2.25 MB pure-Swift macOS desktop & Downloads organizer — auto-archives aged screenshots and clutter by 1/3/7-day rules (including subfolders), stages old installers for review with zero silent deletion, and supports 1-click undo.
+> 2.30 MB pure-Swift macOS desktop & Downloads organizer — auto-archives aged screenshots and clutter by 1/3/7-day rules (including subfolders), stages old installers for review with zero silent deletion, and supports 1-click undo.
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.0.1` · 2.25 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
-- **Direct Installer (.dmg)**: [TidyPulse v1.0.1 (.dmg)](https://github.com/echan666/TidyPulse/releases/download/v1.0.1/TidyPulse-v1.0.1-macOS.dmg)
-- **Global Mirror (jsDelivr CDN)**: [TidyPulse v1.0.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.1-macOS.dmg)
+- **Latest Version**: `v1.0.2` · 2.30 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Direct Installer (.dmg)**: [TidyPulse v1.0.2 (.dmg)](https://github.com/echan666/TidyPulse/releases/download/v1.0.2/TidyPulse-v1.0.2-macOS.dmg)
+- **Global Mirror (jsDelivr CDN)**: [TidyPulse v1.0.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.2-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/TidyPulse/releases/latest)
 - **Feedback & Discussions**: [Feedback & Release Thread (#1)](https://github.com/echan666/TidyPulse/issues/1)
 
@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/ce23fc71-5fa0-4e44-8797-e138cfd99bd9
 - **Zero Silent Deletion (Stage Before Trash)**: Old `.dmg` / `.pkg` installers and 0-byte empty files are listed in a review queue so you stay in full control before moving anything to Trash.
 - **Drag-and-Drop Whitelist & 1-Click Undo**: Drop active project files or add keyword shields (`Invoice`, `Contract`, `Resume`, `Pinned`) to permanently skip them, and revert any batch in one click.
 - **Apple 27 Liquid Glass & Borderless Graphite Dark Mode**: Floating translucent sidebar, concentric `R24 -> R15` Bento cards, menu bar quick popover, and ultra-minimal native controls.
-- **100% On-Device Native Swift (`~2.25 MB`)**: Built natively for Apple Silicon (`M1–M6`, macOS 14.0+) with zero Electron overhead, zero cloud uploads, and silent in-app update checks.
+- **100% On-Device Native Swift (`~2.30 MB`)**: Built natively for Apple Silicon (`M1–M6`, macOS 14.0+) with zero Electron overhead, zero cloud uploads, and silent in-app update checks.
 
 ## 🖼️ Screenshots & Overview
 
@@ -34,12 +34,12 @@ https://github.com/user-attachments/assets/ce23fc71-5fa0-4e44-8797-e138cfd99bd9
 
 ![TidyPulse Borderless Apple Graphite Dark Mode](https://github.com/user-attachments/assets/d89f90bf-5190-4669-8546-cf7f7342162d)
 
-## 📦 Release Notes (v1.0.1)
+## 📦 Release Notes (v1.0.2)
 
-- **Version**: `v1.0.1`
-- **What's New**: Apple 27 Liquid Glass floating-sidebar redesign, recursive Desktop subfolder scanning, streamlined day-interval rule pickers, and borderless Apple Graphite dark mode.
-- **Package**: `TidyPulse-v1.0.1-macOS.dmg` (2.25 MB)
-- **SHA-256**: `568747416b8df3945d4f28fc330837124c016dd21f0212e57f65ecc609cb2c18`
+- **Version**: `v1.0.2`
+- **What's New**: 63.8% faster file scanning with async non-blocking scan/archive/undo, symlink and macOS bundle (.xcodeproj/.photoslibrary) protection with cross-volume atomic moves, plus destination pill, multi-line whitelist, and Reveal-in-Finder history polish.
+- **Package**: `TidyPulse-v1.0.2-macOS.dmg` (2.30 MB)
+- **SHA-256**: `6d24a4caf16673f577573528feead5491b4fe76a050555ed0bcc05295c62c792`
 
 ## 💬 Feedback & Updates
 
