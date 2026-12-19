@@ -10,7 +10,7 @@
 - **国内高速直链（免梯 CDN）**：[TidyPulse v1.1.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.1.0-macOS.dmg)
 - **GitHub Releases 下载**：[TidyPulse v1.1.0 (.dmg)](https://github.com/echan666/TidyPulse/releases/download/v1.1.0/TidyPulse-v1.1.0-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/TidyPulse/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/eba00baf3050)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/6199ad633ce2)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/TidyPulse/issues/1)
 
 ## 🎬 实机演示
@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/e2d4458b-834d-49dd-a9d7-dcd90aaeb649
 - **版本号**：`v1.1.0`
 - **更新说明**：全新「系统瘦身」模块：重复应用排重（自动锁死主副本与运行中实例）、系统缓存/日志与损坏 Plist 清理、保守卸载残留、开发与包缓存及大旧文件体检，全部先入废纸篓可一键撤销
 - **安装包**：`TidyPulse-v1.1.0-macOS.dmg`（2.55 MB）
-- **SHA-256**：`3e11a81baa7782107d7089d89d79521c87b15eacdfa46eaa329280c5b1535760`
+- **SHA-256**：`01365f7666fd0cfb5cdea2cfe99a50cf718cf0547bc0c4ebd6db8d086bd7eeb6`
 
 ## 💬 使用反馈与更新动态
 
