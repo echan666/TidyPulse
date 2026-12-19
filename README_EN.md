@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/e2d4458b-834d-49dd-a9d7-dcd90aaeb649
 - **Version**: `v1.1.0`
 - **What's New**: New Mac System Slimming suite: duplicate app detector (protects primary & running copies), system caches/logs/corrupt plist cleanup, conservative app leftovers, developer/package caches, and large old files — 100% Trash-first and 1-click undoable.
 - **Package**: `TidyPulse-v1.1.0-macOS.dmg` (2.55 MB)
-- **SHA-256**: `3e11a81baa7782107d7089d89d79521c87b15eacdfa46eaa329280c5b1535760`
+- **SHA-256**: `01365f7666fd0cfb5cdea2cfe99a50cf718cf0547bc0c4ebd6db8d086bd7eeb6`
 
 ## 💬 Feedback & Updates
 
